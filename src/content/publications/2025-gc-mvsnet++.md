@@ -5,7 +5,7 @@ year: 2025
 venue: "Neurocomputing"
 summary: "GC-MVSNet++ improves the reconstruction quality of 3D scenes by introducing a novel cost-regularization network based on the principles of dense-connnections. It produces competitive results to state-of-the-art MVSFormer++ paper without using Transformers."
 type: journal
-selected: False
+selected: false
 tags: ["3D Reconstruction", "Multi-view Stereo"]
 links:
   paper: "https://www.sciencedirect.com/science/article/abs/pii/S0925231225019228"
