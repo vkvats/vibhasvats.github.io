@@ -17,6 +17,12 @@ const { pub } = Astro.props as { pub: any };
     {pub.data.venue ? pub.data.venue : pub.data.type}
   </div>
 
+  {pub.data.authorNote ? (
+  <div style="margin-top: 4px; color: var(--muted); font-size: 13px;">
+    {pub.data.authorNote}
+  </div>
+) : null}
+
   {pub.data.summary ? (
     <div style="margin-top: 8px; color: var(--text);">
       {pub.data.summary}

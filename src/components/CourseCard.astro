@@ -1,0 +1,38 @@
+---
+import TagPills from "./TagPills.astro";
+import LinkBar from "./LinkBar.astro";
+
+const { course } = Astro.props as { course: any };
+const d = course.data;
+---
+
+<div class="card" style="padding: 16px;">
+  <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+    <div>
+      <div style="font-weight: 750; font-size: 16px;">
+        {d.course}{" — "}{d.title}
+      </div>
+      <div style="margin-top: 6px; color: var(--muted); font-size: 14px;">
+        {d.role}
+        {d.instructor ? ` · with ${d.instructor}` : ""}
+        {" · "}{d.institution}
+      </div>
+    </div>
+    <div style="color: var(--muted); font-weight: 650; font-size: 14px; white-space: nowrap;">
+      {d.term}
+    </div>
+  </div>
+
+  {(d.level || d.enrollment) ? (
+    <div style="margin-top: 6px; color: var(--muted); font-size: 13px;">
+      {d.level ? d.level.charAt(0).toUpperCase() + d.level.slice(1) : ""}
+      {d.level && d.enrollment ? " · " : ""}
+      {d.enrollment ? `${d.enrollment} students` : ""}
+    </div>
+  ) : null}
+
+  <div class="prose" style="margin-top: 8px;"><slot /></div>
+
+  {d.tags?.length ? <TagPills tags={d.tags} /> : null}
+  <LinkBar links={d.links} />
+</div>

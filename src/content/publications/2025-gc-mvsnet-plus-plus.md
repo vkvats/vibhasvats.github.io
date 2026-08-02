@@ -11,6 +11,6 @@ links:
   paper: "https://www.sciencedirect.com/science/article/abs/pii/S0925231225019228"
   doi: "https://www.sciencedirect.com/science/article/abs/pii/S0925231225019228"
   code: "https://github.com/vkvats/GC-MVSNet-PlusPlus"
-  bibtex: "/bib/gc-mvsnet++-2025.bib"
+  bibtex: "/bib/gc-mvsnet-plus-plus-2025.bib"
   arxiv: "https://arxiv.org/abs/2505.03470"
 ---

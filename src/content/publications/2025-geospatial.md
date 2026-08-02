@@ -1,6 +1,7 @@
 ---
 title: "Geospatial Diffusion for Land Cover Imperviousness Change Forecasting"
-authors: "Vibhas Kumar Vats, Debvrat Varshney, Bhartendu Pandey, Christa Brelsford, Philipe Dias"
+authors: "Debvrat Varshney*, Vibhas Kumar Vats*, Bhartendu Pandey, Christa Brelsford, Philipe Dias"
+authorNote: "* Equal contribution"
 year: 2025
 venue: "SIGSPATIAL"
 type: conference

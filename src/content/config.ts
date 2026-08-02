@@ -24,6 +24,7 @@ const publications = defineCollection({
   schema: z.object({
     title: z.string(),
     authors: z.string(),
+    authorNote: z.string().optional(),
     year: z.number().int(),
     venue: z.string().optional(),
     summary: z.string().optional(),
@@ -83,4 +84,23 @@ const research_themes = defineCollection({
   }),
 });
 
-export const collections = { publications, projects, news, work , research_themes};
+const teaching = defineCollection({
+  type: "content",
+  schema: z.object({
+    course: z.string(),                  // e.g. "CSCI-B551"
+    title: z.string(),
+    institution: z.string(),
+    term: z.string(),                    // e.g. "Fall 2023"
+    year: z.number().int(),              // used for sorting
+    role: z.string(),                    // e.g. "Associate Instructor"
+    instructor: z.string().optional(),   // professor of record
+    slides: z.string().optional(),
+    schedule: z.string().optional(),
+    level: z.enum(["undergraduate", "graduate"]).optional(),
+    enrollment: z.number().int().optional(),
+    tags: z.array(z.string()).default([]),
+    links: linksSchema,
+  }),
+});
+
+export const collections = { publications, projects, news, work , research_themes, teaching};

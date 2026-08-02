@@ -16,8 +16,8 @@ const items = (await getCollection("work"))
 
   <div class="grid" style="gap: 14px;">
     {await Promise.all(items.map(async (it) => {
-      const rendered = await it.render();
-      return <WorkPanel item={it} html={rendered.html} />;
+      const { Content } = await it.render();
+      return <WorkPanel item={it}><Content /></WorkPanel>;
     }))}
   </div>
 </BaseLayout>

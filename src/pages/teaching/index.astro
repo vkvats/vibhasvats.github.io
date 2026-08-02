@@ -1,10 +1,33 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import CourseCard from "../../components/CourseCard.astro";
+import { getCollection } from "astro:content";
+
+const courses = (await getCollection("teaching"))
+  .filter((c) => !c.slug.startsWith("_"))
+  .sort((a, b) => b.data.year - a.data.year);
 ---
 
 <BaseLayout title="Teaching">
   <h1 style="margin-top:0;">Teaching</h1>
   <p style="color: var(--muted);">
-    You can add courses here later.
+    I designed the Computer Vision paper discussion section at Indiana
+    University in 2022 and have taught it every spring since, receiving the
+    Luddy School's Associate Instructor of the Year award for the first
+    iteration. I returned in 2026 as a guest lecturer on generative models. The course is led by my advisor,
+    <a href="https://luddy.iu.edu/people/crandall-david.html" target="_blank" rel="noopener noreferrer">Prof. David Crandall</a>.
+    Over sixteen weeks the section works through the papers that shaped modern
+    visual recognition, from early convolutional networks to vision
+    transformers — the aim being to build intuition and mathematical
+    understanding, not familiarity with a list of names.
   </p>
+
+  <div style="height: 14px;"></div>
+
+  <div class="grid" style="gap: 14px;">
+    {await Promise.all(courses.map(async (c) => {
+      const { Content } = await c.render();
+      return <CourseCard course={c}><Content /></CourseCard>;
+    }))}
+  </div>
 </BaseLayout>
