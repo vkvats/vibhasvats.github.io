@@ -2,11 +2,11 @@
 company: "Oak Ridge National Laboratory"
 role: "Research Intern"
 location: "Knoxville, TN, USA"
-impact: "Improved X by Y% (placeholder)."
+impact: "Made direct polygon extraction practical at high resolution — ~14× faster inference, ~10× lower memory."
+tags: ["GeoAI", "remote sensing", "polygon extraction", "transformers"]
 start: "2025-09"
 end: "2026-03"
 backgroundImage: "/images/ornl.png"
-tags: ["vision", "systems", "GeoAI"]
 links:
   company: "https://ornl.gov"
   # repo: "https://github.com/"
