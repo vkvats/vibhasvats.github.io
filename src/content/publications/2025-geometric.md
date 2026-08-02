@@ -6,7 +6,7 @@ venue: "ACM Computing Surveys"
 type: conference
 selected: true
 summary: "This survey examines how geometry can be integrated into deep learning frameworks for depth estimation and related computer vision problems. It presents a taxonomy of common geometry-based constraints, compares existing methods, and discusses future research opportunities."
-tags: ["3D Reconstruction", "Depth Estimation", "Multi-View Stereo", "Survey"]
+tags: ["Survey", "3D Reconstruction", "Multi-View Stereo", "Depth Estimation"]
 links:
   arxiv: "https://arxiv.org/abs/2403.12431"
   pdf: "https://doi.org/10.1145/3729221"

@@ -6,7 +6,7 @@ venue: "ICCBR"
 type: conference
 selected: false
 summary: "This paper examines how different deep learning architectures influence feature extraction for case-based classification. By comparing multiple models, we show that the usefulness of extracted features depends on both the network design and the data available for training. The study also provides guidance for choosing suitable models for case-based reasoning tasks."
-tags: ["case based reasoning", "cbr"]
+tags: ["Case-Based Reasoning", "Deep Learning"]
 links:
 #   arxiv: "https://arxiv.org/abs/XXXX.XXXXX"
   pdf: "https://homes.luddy.indiana.edu/leake/papers/p-23-03.pdf"

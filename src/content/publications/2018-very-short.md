@@ -6,7 +6,7 @@ venue: "ICCCA"
 type: conference
 selected: false
 summary: "This paper develops a load forecasting approach for smart meter data that works across several forecasting ranges, from 15-minute and hour-ahead prediction to day-ahead, month-ahead, and season-ahead forecasting. We evaluate the method on a real campus distribution system with mixed load types, showing its usefulness in practical and diverse energy settings."
-tags: ["Power systems",]
+tags: ["Power Systems",]
 links:
   pdf: "https://drive.google.com/file/d/1AzFRglRnGVgWEKNxUvYs9iBQ2_hT--NN/view"
   doi: "https://doi.org/..."

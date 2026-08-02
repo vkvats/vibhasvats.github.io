@@ -6,7 +6,7 @@ venue: "WACV"
 summary: "GC-MVSnet explicitly models geomtric consistency constraints across different views to acceralte optimization and geometric understanding of learning-based models. We produce state-of-the-art results on DTU, BlendedMVS, and Tanks & Temples datasets."
 type: conference
 selected: true
-tags: ["3D Reconstruction", "Multi-view Stereo"]
+tags: ["3D Reconstruction", "Multi-View Stereo"]
 links:
   pdf: "https://openaccess.thecvf.com/content/WACV2024/papers/Vats_GC-MVSNet_Multi-View_Multi-Scale_Geometrically-Consistent_Multi-View_Stereo_WACV_2024_paper.pdf"
   code: "https://github.com/vkvats/GC-MVSNet"

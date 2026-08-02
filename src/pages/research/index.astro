@@ -7,8 +7,8 @@ const themes = (await getCollection("research_themes"))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
 ---
 
-<BaseLayout title="Research">
-  <h1 style="margin-top:0;">Research</h1>
+<BaseLayout title="Research Themes">
+  <h1 style="margin-top:0;">Research Themes</h1>
   <p style="color: var(--muted); max-width: 80ch;">
     Paper categorization by research areas
   </p>
