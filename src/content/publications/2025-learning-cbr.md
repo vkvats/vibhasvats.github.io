@@ -12,6 +12,6 @@ links:
 #   arxiv: "https://arxiv.org/abs/XXXX.XXXXX"
   pdf: "https://homes.luddy.indiana.edu/leake/papers/p-25-03.pdf"
 #   doi: "https://doi.org/..."
-  bibtex: "/bib/learning-2023-cbr.bib"
+  bibtex: "/bib/learning-2025-cbr.bib"
 ---
 Optional: short extra notes (not shown unless you add a detail page later).
