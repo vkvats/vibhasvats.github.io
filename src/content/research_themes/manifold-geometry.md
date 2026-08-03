@@ -1,5 +1,5 @@
 ---
-title: "Model Collapse & Manifold Geometry"
+title: "Model Collapse"
 order: 3
 description: "Developing core deep learning methods for representation learning, model design, and robust visual reasoning."
 tags: 	["Manifold Geometry", "Model Collapse", "Knowledge Distillation"]

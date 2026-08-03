@@ -1,7 +1,7 @@
 ---
 title: "MoG-Splatting"
 tagline: "Paper under review."
-tags: ["Novel View Synthesis", "3D Reconstruction"]
+tags: ["Novel View Synthesis",]
 relatedPublications: []
 links: {}
 ---
