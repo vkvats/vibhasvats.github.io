@@ -14,3 +14,4 @@ links:
   bibtex: "/bib/gc-mvsnet-plus-plus-2025.bib"
   arxiv: "https://arxiv.org/abs/2505.03470"
 ---
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

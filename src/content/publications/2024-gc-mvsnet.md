@@ -17,3 +17,4 @@ links:
   supplement: "https://vkvats.github.io/GCMVSNet-page/static/pdfs/0713-supp.pdf" 
   updated: "https://www.sciencedirect.com/science/article/abs/pii/S0925231225019228"
 ---
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

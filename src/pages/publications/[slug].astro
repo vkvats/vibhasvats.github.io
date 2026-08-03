@@ -1,0 +1,45 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LinkBar from "../../components/LinkBar.astro";
+import TagPills from "../../components/TagPills.astro";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const items = (await getCollection("publications"))
+    .filter(p => !p.slug.startsWith("_"));
+  return items.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+const { item } = Astro.props;
+const { Content } = await item.render();
+
+const hasBody = (item.body ?? "").trim().length > 0;
+const d = item.data;
+---
+
+<BaseLayout title={d.title}>
+  <section class="card" style="padding: 16px;">
+    <h1 style="margin:0;">{d.title}</h1>
+    <div style="margin-top: 8px; color: var(--muted);">{d.authors}</div>
+    {d.authorNote ? (
+      <div style="margin-top: 4px; color: var(--muted); font-size: 13px;">{d.authorNote}</div>
+    ) : null}
+    <div style="margin-top: 6px; color: var(--muted); font-size: 14px;">
+      {d.venue ? d.venue : d.type}{" • "}{d.year}
+    </div>
+    {d.tags?.length ? <TagPills tags={d.tags} /> : null}
+    <LinkBar links={d.links} />
+  </section>
+
+  {hasBody ? (
+    <>
+      <div style="height: 14px;"></div>
+      <section class="card" style="padding: 16px;">
+        <div class="prose"><Content /></div>
+      </section>
+    </>
+  ) : null}
+
+  <div style="height: 14px;"></div>
+  <a href="/publications" style="color: var(--muted); font-size: 14px;">← All publications</a>
+</BaseLayout>

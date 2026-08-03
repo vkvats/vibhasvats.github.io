@@ -14,4 +14,4 @@ links:
 #   doi: "https://doi.org/..."
   bibtex: "/bib/learning-2025-cbr.bib"
 ---
-Optional: short extra notes (not shown unless you add a detail page later).
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

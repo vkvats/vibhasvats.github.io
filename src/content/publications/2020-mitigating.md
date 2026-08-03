@@ -12,4 +12,4 @@ links:
   doi: "https://link.springer.com/chapter/10.1007/978-981-15-2854-5_26"
   bibtex: "/bib/mitigating-2020.bib"
 ---
-Optional: short extra notes (not shown unless you add a detail page later).
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

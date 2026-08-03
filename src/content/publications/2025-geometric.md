@@ -13,4 +13,4 @@ links:
   doi: "https://doi.org/10.1145/3729221"
   bibtex: "/bib/geometric-2025.bib"
 ---
-Optional: short extra notes (not shown unless you add a detail page later).
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

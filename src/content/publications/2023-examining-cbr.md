@@ -12,4 +12,4 @@ links:
   pdf: "https://homes.luddy.indiana.edu/leake/papers/p-23-03.pdf"
   bibtex: "/bib/examining-2023-cbr.bib"
 ---
-Optional: short extra notes (not shown unless you add a detail page later).
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->

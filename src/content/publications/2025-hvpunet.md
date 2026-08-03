@@ -11,4 +11,4 @@ links:
   pdf: "https://openaccess.thecvf.com/content/ICCV2025/papers/Ha_HVPUNet_Hybrid-Voxel_Point-cloud_Upsampling_Network_ICCV_2025_paper.pdf"
   bibtex: "/bib/hvpunet-2025.bib"
 ---
-Optional: short extra notes (not shown unless you add a detail page later).
+<!-- Detail-page writeup goes here. Length should track the paper's importance. Leave empty to render a clean metadata-only page. -->
