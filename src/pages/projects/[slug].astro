@@ -13,6 +13,7 @@ export async function getStaticPaths() {
 
 const { item } = Astro.props;
 const { Content } = await item.render();
+const hasBody = (item.body ?? "").trim().length > 0;
 
 const pubs = (await getCollection("publications"))
   .filter(p => !p.slug.startsWith("_"));
@@ -20,6 +21,7 @@ const related = pubs.filter(p => item.data.relatedPublications?.includes(p.slug)
 ---
 
 <BaseLayout title={item.data.title}>
+  <a href="/projects" style="color: var(--muted); font-size: 14px; display: inline-block; margin-bottom: 12px;">← All projects</a>
   <section class="card" style="padding: 16px;">
     <h1 style="margin:0;">{item.data.title}</h1>
     {item.data.tagline ? <p style="color: var(--muted); margin-top: 8px;">{item.data.tagline}</p> : null}
@@ -27,11 +29,14 @@ const related = pubs.filter(p => item.data.relatedPublications?.includes(p.slug)
     <LinkBar links={item.data.links} />
   </section>
 
-  <div style="height: 14px;"></div>
-
-  <section class="card" style="padding: 16px;">
-    <Content />
-  </section>
+  {hasBody ? (
+    <>
+      <div style="height: 14px;"></div>
+      <section class="card" style="padding: 16px;">
+        <div class="prose"><Content /></div>
+      </section>
+    </>
+  ) : null}
 
   {related.length ? (
     <>
