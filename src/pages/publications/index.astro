@@ -21,28 +21,34 @@ const tags = Array.from(
 
 <BaseLayout title="Publications">
   <section class="card" style="padding: 16px;">
-    <h1 style="margin:0;">Publications</h1>
-    <p style="margin: 8px 0 0 0; color: var(--muted);">
-      Publications are generated from a single collection.
-    </p>
+    <div style="display:flex; gap:16px; flex-wrap:wrap; justify-content:space-between; align-items:flex-start;">
+      <div style="flex:1 1 240px; min-width:240px;">
+        <h1 style="margin:0;">Publications</h1>
+        <p style="margin: 8px 0 0 0; color: var(--muted);">
+          Peer-reviewed papers and preprints. Click any title for details.
+        </p>
+      </div>
 
-    <div class="scholar-stats" style="display:flex; gap:12px; flex-wrap:wrap; margin-top: 14px;">
-      <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
-        <div style="color: var(--muted); font-size: 13px;">Citations</div>
-        <div style="font-weight: 850; font-size: 20px;">{scholar.citations}</div>
-      </div>
-      <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
-        <div style="color: var(--muted); font-size: 13px;">h-index</div>
-        <div style="font-weight: 850; font-size: 20px;">{scholar.h_index}</div>
-      </div>
-      <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
-        <div style="color: var(--muted); font-size: 13px;">i10-index</div>
-        <div style="font-weight: 850; font-size: 20px;">{scholar.i10_index}</div>
-      </div>
-      <div style="align-self:end; color: var(--muted); font-size: 13px;">
-        Updated: {scholar.last_updated}
-        {" • "}
-        <a href={scholar.profile_url} target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <div class="scholar-stats" style="display:flex; flex-direction:column; gap:8px; align-items:flex-end;">
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
+            <div style="color: var(--muted); font-size: 13px;">Citations</div>
+            <div style="font-weight: 850; font-size: 20px;">{scholar.citations}</div>
+          </div>
+          <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
+            <div style="color: var(--muted); font-size: 13px;">h-index</div>
+            <div style="font-weight: 850; font-size: 20px;">{scholar.h_index}</div>
+          </div>
+          <div class="card scholar-stat-card" style="padding: 12px; box-shadow:none;">
+            <div style="color: var(--muted); font-size: 13px;">i10-index</div>
+            <div style="font-weight: 850; font-size: 20px;">{scholar.i10_index}</div>
+          </div>
+        </div>
+        <div style="color: var(--muted); font-size: 13px;">
+          Updated: {scholar.last_updated}
+          {" • "}
+          <a href={scholar.profile_url} target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </div>
       </div>
     </div>
   </section>

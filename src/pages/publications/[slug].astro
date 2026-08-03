@@ -15,6 +15,12 @@ const { Content } = await item.render();
 
 const hasBody = (item.body ?? "").trim().length > 0;
 const d = item.data;
+
+const projects = (await getCollection("projects"))
+  .filter(p => !p.slug.startsWith("_"));
+const parentProjects = projects.filter(
+  p => p.data.relatedPublications?.includes(item.slug)
+);
 ---
 
 <BaseLayout title={d.title}>
@@ -29,6 +35,15 @@ const d = item.data;
     </div>
     {d.tags?.length ? <TagPills tags={d.tags} /> : null}
     <LinkBar links={d.links} />
+    {parentProjects.length ? (
+      <div style="margin-top: 12px; font-size: 14px;">
+        {parentProjects.map(p => (
+          <a href={`/projects/${p.slug}`} style="color: var(--accent); text-decoration: none;">
+            Part of the {p.data.title} project →
+          </a>
+        ))}
+      </div>
+    ) : null}
   </section>
 
   {hasBody ? (
