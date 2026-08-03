@@ -39,8 +39,10 @@ const projects = defineCollection({
   type: "content",
   schema: z.object({
     title: z.string(),
-    tagline: z.string().optional(),
     teaser: z.string().optional(), // path under /public, e.g. "/images/..."
+    diagram: z.string().optional(),        // optional figure shown on the detail page
+    diagramCaption: z.string().optional(), // optional caption under the diagram
+    tagline: z.string().optional(),
     tags: z.array(z.string()).default([]),
     relatedPublications: z.array(z.string()).default([]), // slugs of publications
     links: linksSchema,

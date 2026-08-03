@@ -29,6 +29,19 @@ const related = pubs.filter(p => item.data.relatedPublications?.includes(p.slug)
     <LinkBar links={item.data.links} />
   </section>
 
+  {item.data.diagram ? (
+    <>
+      <div style="height: 14px;"></div>
+      <section class="card" style="padding: 16px;">
+        <img src={item.data.diagram} alt={item.data.diagramCaption ?? item.data.title}
+             style="width: 100%; height: auto; display: block; border-radius: 12px;" />
+        {item.data.diagramCaption ? (
+          <p style="color: var(--muted); font-size: 13px; margin: 10px 2px 0;">{item.data.diagramCaption}</p>
+        ) : null}
+      </section>
+    </>
+  ) : null}
+
   {hasBody ? (
     <>
       <div style="height: 14px;"></div>

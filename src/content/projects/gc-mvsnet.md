@@ -1,9 +1,11 @@
 ---
-title: "GC-MVSNet"
+title: "Multi-View Stereopsis"
 tagline: "Making geometric consistency an explicit training signal for multi-view stereo."
 teaser: "/images/projects/gc-mvsnet.jpg"
 tags: ["3D Reconstruction", "Multi-View Stereo", "Depth Estimation"]
 relatedPublications: ["2024-gc-mvsnet", "2025-gc-mvsnet-plus-plus"]
+diagram: "/images/projects/gc-mvsnet.jpg"
+diagramCaption: "Our multi-view, multi-scale geometric consistency checking process. During training, the geometric consistency of the estimated depth map is explicitly modeled across multiple source views. This allows the model to more quickly and accurately learn about geometric consistency, allowing the trained model to produce better reconstructions during inference."
 links:
   code: "https://github.com/vkvats/GC-MVSNet"
 ---
