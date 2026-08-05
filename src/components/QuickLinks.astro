@@ -6,7 +6,7 @@ const links = [
   { label: "GitHub", href: "https://github.com/vkvats", external: true },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/vibhasvats/", external: true },
   { label: "Email", href: "mailto:vkvatsdss@gmail.com", external: true },
-//   { label: "CV (PDF)", href: cvUrl, external: false },
+  // { label: "CV (PDF)", href: "/files/cv.pdf", external: false },
   { label: "ORCID", href: "https://orcid.org/0000-0002-7232-0121", external: true },
 ];
 ---
@@ -18,8 +18,7 @@ const links = [
       href={l.href}
       target={l.external ? "_blank" : undefined}
       rel={l.external ? "noopener noreferrer" : undefined}
-      style={l.label === "CV (PDF)" ? "font-weight:650;" : undefined}
-      style="padding:6px 10px; font-size:13px;"
+      style={`padding:6px 10px; font-size:13px;${l.label === "CV (PDF)" ? " font-weight:650;" : ""}`}
     >
       {l.label}
     </a>

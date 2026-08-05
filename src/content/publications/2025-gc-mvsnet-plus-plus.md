@@ -3,7 +3,7 @@ title: "Blending 3D geometry and machine learning for multi-view stereopsis"
 authors: "Vibhas Vats, Md. Alimoor Reza, David Crandall, Soon-heung Jung"
 year: 2025
 venue: "Neurocomputing"
-summary: "GC-MVSNet++ improves the reconstruction quality of 3D scenes by introducing a novel cost-regularization network based on the principles of dense-connnections. It produces competitive results to state-of-the-art MVSFormer++ paper without using Transformers."
+summary: "GC-MVSNet++ improves the reconstruction quality of 3D scenes by introducing a novel cost-regularization network based on the principles of dense-connections. It produces competitive results to state-of-the-art MVSFormer++ paper without using Transformers."
 type: journal
 selected: false
 tags: ["3D Reconstruction", "Multi-View Stereo"]
