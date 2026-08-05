@@ -2,6 +2,8 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection } from "astro:content";
 
+const PLACEHOLDER = "/images/placeholder-teaser.png";
+
 const themes = (await getCollection("research_themes"))
   .filter(t => !t.slug.startsWith("_"))
   .sort((a, b) => (a.data.order ?? 0) - (b.data.order ?? 0));
@@ -17,9 +19,7 @@ const themes = (await getCollection("research_themes"))
     {themes.map(t => (
       <a href={`/research/${t.slug}`} style="color: inherit; text-decoration:none;">
         <div class="card theme-card">
-          {t.data.image ? (
-            <img class="theme-img" src={t.data.image} alt="" loading="lazy" />
-          ) : null}
+          <img class="theme-img" src={t.data.image ?? PLACEHOLDER} alt="" loading="lazy" />
 
           <div class="theme-body">
             <div class="theme-title">{t.data.title}</div>
