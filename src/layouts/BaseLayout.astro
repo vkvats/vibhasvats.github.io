@@ -3,8 +3,17 @@ import "../styles/global.css";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
 
-const { title, bodyClass } = Astro.props;
+const { title, description, image, bodyClass } = Astro.props;
+
 const fullTitle = title ? `${title} | Vibhas Vats` : "Vibhas Vats";
+
+const DEFAULT_DESCRIPTION =
+  "Ph.D. candidate in computer vision at Indiana University Bloomington. Research in 3D reconstruction, multi-view stereo, and GeoAI.";
+
+const desc = (description ?? DEFAULT_DESCRIPTION).replace(/\s+/g, " ").trim().slice(0, 300);
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL(image ?? "/og-default.png", Astro.site).href;
 ---
 
 <!doctype html>
@@ -13,11 +22,28 @@ const fullTitle = title ? `${title} | Vibhas Vats` : "Vibhas Vats";
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
 
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vibhas Vats" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={fullTitle} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={desc} />
+    <meta name="twitter:image" content={ogImage} />
   </head>
   <body class={bodyClass}>
     <Navbar />

@@ -34,7 +34,7 @@ const matchingPubs = pubs
   .sort((a, b) => b.data.year - a.data.year);
 ---
 
-<BaseLayout title={item.data.title}>
+<BaseLayout title={item.data.title} description={item.data.description}>
   <a href="/research" style="color: var(--muted); font-size: 14px; display: inline-block; margin-bottom: 12px;">← All research themes</a>
   <section class="card" style="padding: 16px;">
     <h1 style="margin:0;">{item.data.title}</h1>

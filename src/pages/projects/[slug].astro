@@ -20,7 +20,7 @@ const pubs = (await getCollection("publications"))
 const related = pubs.filter(p => item.data.relatedPublications?.includes(p.slug));
 ---
 
-<BaseLayout title={item.data.title}>
+<BaseLayout title={item.data.title} description={item.data.tagline}>
   <a href="/projects" style="color: var(--muted); font-size: 14px; display: inline-block; margin-bottom: 12px;">← All projects</a>
   <section class="card" style="padding: 16px;">
     <h1 style="margin:0;">{item.data.title}</h1>
